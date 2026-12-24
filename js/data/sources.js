@@ -1,8 +1,8 @@
 // Where each lesson's facts come from. Lessons cite these by key.
 export const sources = {
   guide: {
-    label: 'Washington State Driver Guide, current edition',
-    url: 'https://dol.wa.gov/driver-licenses-and-permits/driver-training-and-testing/driver-guides',
+    label: 'Washington Driver Guide, 2025 edition',
+    url: 'https://dol.wa.gov/media/pdf/4745/driver-guidepdf/download?inline',
   },
   guide2023: {
     label: 'Washington Driver Guide, April 2023 edition',

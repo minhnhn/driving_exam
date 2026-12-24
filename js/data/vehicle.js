@@ -26,6 +26,10 @@ export default {
     { title: 'Insurance', src: ['guide'], points: [
       'You must carry proof of liability insurance.',
       'The minimum is $25,000 for one person, $50,000 for two or more people, and $10,000 for property.' ] },
+    { title: 'Loads, animals and ferries', src: ['guide'], points: [
+      'Driving with an unsecured load is illegal. Tie it down with rope, netting or straps.',
+      'An animal in a truck bed needs a harness or an enclosure.',
+      'In a ferry line, don’t cut in, and don’t block driveways or intersections. Bicyclists may pass the line.' ] },
   ],
   questions: [
     ['ve01', 'Who must wear a seat belt or use a child seat?', ['Everyone in the vehicle', 'Only the driver', 'Only people in front', 'Only people under 18'], 'Washington law covers every person in the vehicle.'],
@@ -43,5 +47,8 @@ export default {
     ['ve13', 'What must you be able to show about insurance?', ['Proof of liability coverage', 'Proof of life insurance', 'Nothing, because it is optional', 'A receipt for your last repair'], 'Keep proof with you or in the vehicle.'],
     ['ve14', 'How should a lap belt sit?', ['Low across the hips', 'Across the stomach', 'Across the chest', 'Loose on the legs'], 'On the hips, strong bones take the force of a crash.'],
     ['ve15', 'What is the least liability insurance for injury to one person?', ['$25,000', '$5,000', '$10,000', '$100,000'], 'The minimums are $25,000 for one person, $50,000 for two or more, and $10,000 for property.'],
+    ['ve16', 'You carry furniture in an open truck bed. What must you do?', ['Tie it down so that nothing can fall or slide', 'Drive below 45 mph', 'Have a passenger hold it and drive slowly', 'Turn on your hazard lights'], 'Driving with an unsecured load is against the law.'],
+    ['ve17', 'May a dog ride in the open bed of a truck?', ['Only with a harness or an enclosure', 'Yes, if it is trained to lie down', 'Yes, below 25 mph', 'Yes, on local streets'], 'The animal must not be able to jump or fall out.'],
+    ['ve18', 'You are slowing where the driver behind you may not expect it. How do you warn them?', ['Tap your brake pedal three or four times', 'Honk twice', 'Wave your right arm out of the window', 'Flash your high beams'], 'The flashing brake lights catch their attention.'],
   ],
 };

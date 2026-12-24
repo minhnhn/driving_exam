@@ -2,8 +2,9 @@ export default {
   id: 'lanes', title: 'Lanes, passing and following', weight: 4,
   blurb: 'Space around you, lane changes and freeways',
   lessons: [
-    { title: 'Following distance', src: ['guide2023'], points: [
-      'Use the four-second rule above 30 mph. At 30 mph or less, two to three seconds is enough in good conditions.',
+    { title: 'Following distance', src: ['guide', 'guide2023'], points: [
+      'The 2025 guide says to leave at least twice the length of your vehicle. Treat that as the bare minimum, for slow traffic.',
+      'Counting seconds is safer, and the 2023 guide taught it. Use four seconds above 30 mph. At 30 mph or less, two to three seconds is enough in good conditions.',
       'Pick a sign or pole. When the car ahead passes it, count “one-one-thousand, two-one-thousand…” until you reach it.',
       'If you get there before you finish counting, drop back.',
       'Add space on slippery roads, behind motorcycles, behind large vehicles, and in poor visibility.',
@@ -25,13 +26,19 @@ export default {
       'Don’t start to pass within one third of a mile of a hill or curve.' ] },
     { title: 'Freeways', src: ['guide', 'guide2023'], points: [
       'Use the on-ramp to reach the speed of traffic. Look for a gap of about four seconds.',
+      'Drivers already on the freeway have right-of-way. Use the whole ramp, your signal and your mirrors.',
       'Don’t stop at the end of the ramp unless you must.',
       'When you leave, slow down on the exit ramp, not on the freeway.',
       'Missed your exit? Go to the next one. Backing up on a freeway or its shoulder is illegal.',
       'On a two-lane road, if five or more vehicles are lined up behind you, pull over where it is safe and let them pass.' ] },
+    { title: 'Zipper merge', src: ['guide'], points: [
+      'Use this when a lane closes and traffic is slow or stopped.',
+      'Stay in your lane, and use both lanes up to the merge point.',
+      'Take turns, one car from each lane.',
+      'It improves traffic flow by 60 percent. Using the open lane to its end is not cutting in line.' ] },
   ],
   questions: [
-    ['ln01', 'You are driving 50 mph on a dry road. How much space should you leave behind the car ahead?', ['At least four seconds', 'One second', 'Two car lengths', 'Half a second'], 'Use four seconds above 30 mph, and more in bad conditions.'],
+    ['ln01', 'You count seconds to check your following distance. At 50 mph on a dry road, how many should you leave?', ['At least four', 'At least one', 'At least two', 'Half a second'], 'Use four seconds above 30 mph, and more in bad conditions.'],
     ['ln02', 'How do you measure following distance?', ['Count the seconds until you reach an object the car ahead passed', 'Count the lane lines you can see between your car and theirs', 'Compare your speedometers', 'Check whether you can read their license plate'], 'Counting in seconds works at any speed, because the distance grows as you go faster.'],
     ['ln03', 'A driver is following you too closely. There is no lane to your right. What do you do?', ['Slow down gradually so that they can pass', 'Brake hard to warn them', 'Speed up until there is more space behind you', 'Turn on your high beams'], 'Slowing gradually gives them a chance to pass. Sudden braking could cause a crash.'],
     ['ln04', 'What must you do just before you change lanes?', ['Look over your shoulder into your blind zone', 'Tap the brakes twice', 'Turn on your hazard lights to warn other drivers', 'Look only in the rearview mirror'], 'Mirrors don’t show everything. Turn your head and check.'],
@@ -47,5 +54,8 @@ export default {
     ['ln14', 'In which situation should you leave extra following distance?', ['Behind a motorcycle', 'Behind a car going your speed on a dry day', 'On a straight, empty road', 'When you are late'], 'Motorcycles can stop quickly, and a rider who falls has no protection.'],
     ['ln15', 'May you use the carpool lane to pass slower traffic when you are alone?', ['No', 'Yes, for less than a mile', 'Yes, if you signal', 'Yes, on weekends'], 'HOV lanes are not passing lanes. You need the posted number of people.', 'hov'],
     ['ln16', 'How close may you follow a fire truck responding to an emergency?', ['No closer than 500 feet', 'No closer than 100 feet', 'Three car lengths', 'As close as you like behind it'], 'Stay at least 500 feet back.'],
+    ['ln17', 'What is the least space the driver guide says to leave between you and the vehicle ahead?', ['Twice the length of your vehicle', 'Half the length of your vehicle', 'The length of your vehicle', 'About 3 feet'], 'The guide says at least twice the length of your vehicle. At higher speeds, leave much more.'],
+    ['ln18', 'A lane is closed ahead, and traffic is crawling. How does a zipper merge work?', ['Use both lanes to the merge point, then take turns', 'Move over a mile early and block the closing lane', 'Drivers in the closing lane all wait until the end', 'The fastest driver goes first'], 'Staying in both lanes and taking turns keeps traffic moving.', 'laneends'],
+    ['ln19', 'You are merging onto a freeway. Who has right-of-way?', ['Drivers already on the freeway', 'Drivers on the ramp', 'Whoever is going faster', 'Whoever signals first'], 'Adjust your speed to find a space, so that nobody has to brake or swerve for you.', 'merge'],
   ],
 };

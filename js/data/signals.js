@@ -15,7 +15,8 @@ export default {
       'Yellow arrow: the light for that direction is about to turn red.',
       'Green arrow: you may go that way. Oncoming and crossing traffic is stopped.',
       'Signal not working: treat the intersection as a four-way stop.',
-      'Ramp meter: stop at the white line on red, go on green.' ] },
+      'Ramp meter: stop at the white line on red, go on green.',
+      'Police, road workers and school crossing guards can overrule any signal. Follow their directions.' ] },
     { title: 'Yellow lines separate opposite directions', src: ['guide'], art: ['dashyellow', 'solidyellow', 'mixyellow'], points: [
       'Dashed yellow: you may pass when it is safe.',
       'Solid yellow on your side: no passing.',
@@ -54,5 +55,6 @@ export default {
     ['sl16', 'You are stopped at a red light with a bike box in front of you. What is correct?', ['Stay behind the box and don’t turn right on red', 'Stop inside the box', 'Turn right on red after a full stop', 'Move into the box if there are no bicycles'], 'The box lets bicyclists wait in front and go first. Stay back until it is clear.', 'bikebox'],
     ['sl17', 'What does a ramp meter tell you to do on red?', ['Stop at the white line', 'Merge quickly', 'Leave the freeway', 'Move to the HOV lane'], 'Ramp meters space out cars entering a freeway. Go when the light turns green.'],
     ['sl18', 'You face a steady red arrow pointing left. What does it mean?', ['You may not move in the direction of the arrow', 'You may turn left if you yield', 'Left turns are allowed after honking', 'Only buses must stop'], 'The guide says a red arrow means no movement in the arrow’s direction.', 'arrowred'],
+    ['sl19', 'A police officer waves you through a red light. What do you do?', ['Follow the officer’s directions', 'Obey the light', 'Stop and ask to be sure', 'Wait for the next green'], 'Officers, construction workers and crossing guards can overrule signals, and you must follow them.', 'lightred'],
   ],
 };

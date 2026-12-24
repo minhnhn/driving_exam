@@ -16,12 +16,13 @@ export default {
       'Facing oncoming traffic, or beside another parked car (double parking).',
       'On a freeway shoulder, unless it is an emergency.',
       'White curb: short stops only. Yellow or red curb: loading zone or other restriction.' ] },
-    { title: 'Parking on a hill', src: ['guide2023'], art: ['uphill', 'downhill', 'nocurb'], points: [
+    { title: 'Parking on a hill', src: ['guide'], art: ['uphill', 'downhill', 'nocurb'], points: [
       'Always set the parking brake.',
       'Uphill with a curb: turn your wheels away from the curb.',
       'Downhill with a curb: turn your wheels toward the curb.',
       'No curb, uphill or downhill: turn your wheels toward the edge of the road.',
-      'The idea is the same each time. If the car rolls, the curb stops it, or it rolls away from traffic.' ] },
+      'The idea is the same each time. If the car rolls, the curb stops it, or it rolls away from traffic.',
+      'If you face uphill and the curb is low or rounded, the guide says turning toward the curb may be safer.' ] },
     { title: 'School and work zones', src: ['guide'], art: ['school', 'workers'], points: [
       'School zone: 20 mph.',
       'Work zone: slow down even if you see no workers, and obey flaggers.',
@@ -31,13 +32,19 @@ export default {
       'Move over a lane if it is safe.',
       'If you can’t, slow to at least 10 mph below the posted limit, and never go faster than 50 mph.',
       'The zone covers 200 feet before and after the vehicle. Fines are doubled.' ] },
+    { title: 'Before you walk away', src: ['guide'], points: [
+      'Check your mirrors, then open the door with the hand farthest from it. This “Dutch Reach” turns you to look for bicyclists.',
+      'It is a crime to leave a child under 12 alone in a parked vehicle, or a child under 16 alone with the motor running.',
+      'It is a crime to leave an animal in a vehicle if heat, cold or lack of air or water could harm it.',
+      'Don’t block the striped area beside a disabled parking space, or park in a disabled space without a placard or plates.',
+      'You may park at an electric vehicle charger only while you are plugged in.' ] },
   ],
   questions: [
     ['pk01', 'How far from a fire hydrant must you park?', ['15 feet', '5 feet', '30 feet', '50 feet'], 'Firefighters need space to connect hoses.'],
     ['pk02', 'How far from a stop sign must you park?', ['30 feet', '10 feet', '15 feet', '75 feet'], 'Closer than that, your car hides the sign and people crossing. The same distance applies to signals and yield signs.'],
     ['pk03', 'How far from a railroad crossing must you park?', ['50 feet', '15 feet', '30 feet', '100 feet'], 'Leave space so that drivers can see an approaching train.', 'crossbuck'],
     ['pk04', 'When you park beside a curb, how close must you be?', ['Within 12 inches', 'Within 18 inches', 'Within 2 feet', 'Touching it'], 'Your wheels must be no more than 12 inches from the curb.'],
-    ['pk05', 'You park facing uphill beside a curb. Which way do you turn your wheels?', ['Away from the curb', 'Toward the curb', 'Straight ahead', 'It makes no difference'], 'If the car rolls back, the front tire catches the curb and stops it.', 'uphillq'],
+    ['pk05', 'You park facing uphill beside a tall curb. Which way do you turn your wheels?', ['Away from the curb', 'Toward the curb', 'Straight ahead', 'It makes no difference'], 'If the car rolls back, the front tire catches the curb and stops it.', 'uphillq'],
     ['pk06', 'You park facing downhill beside a curb. Which way do you turn your wheels?', ['Toward the curb', 'Away from the curb', 'Straight ahead', 'Toward the center line'], 'If the car rolls forward, the tire hits the curb and stops it.', 'downhillq'],
     ['pk07', 'You park on a hill with no curb. Which way do you turn your wheels?', ['Toward the edge of the road', 'Toward the center of the road', 'Straight ahead', 'Left if uphill, right if downhill'], 'If the car rolls, it rolls away from traffic. This is true uphill and downhill.', 'nocurbq'],
     ['pk08', 'How close to a driveway may you park?', ['No closer than 5 feet', 'No closer than 1 foot', 'No closer than 20 feet', 'No closer than 30 feet'], 'The same 5 feet applies to alleys and private roads.'],
@@ -48,5 +55,9 @@ export default {
     ['pk13', 'There are no workers in sight in a work zone. What do you do?', ['Slow down and follow the signs', 'Drive at your normal speed', 'Move the cones aside', 'Use the closed lane'], 'Narrow lanes, bumps and equipment are still hazards.', 'workers'],
     ['pk14', 'When may you stop on a freeway shoulder?', ['Only in an emergency', 'To check a map', 'To make a phone call', 'To wait for a friend'], 'Take the next exit for anything that is not an emergency.'],
     ['pk15', 'What should you always do when you park on a hill?', ['Set the parking brake', 'Leave the car in neutral', 'Leave the hazard lights on', 'Turn on the headlights'], 'Set the brake first, then turn the wheels the right way.'],
+    ['pk16', 'What is the “Dutch Reach”?', ['Opening your door with the hand farthest from it', 'Reaching back to unlock a door', 'Signaling with your left arm', 'Turning the wheel with one hand while parking'], 'It turns your body, so that you see bicyclists before you open the door.'],
+    ['pk17', 'It is a crime to leave a child alone in a parked vehicle if they are under what age?', ['12', '5', '8', '18'], 'With the motor running, it is a crime for any child under 16.'],
+    ['pk18', 'When may you park at an electric vehicle charging station?', ['Only while your vehicle is plugged in', 'Any time, if you drive an electric car', 'For up to 15 minutes in any car', 'At night, in any car'], 'It is illegal to park there without being connected, even in an electric vehicle.'],
+    ['pk19', 'What are the white stripes beside a disabled parking space for?', ['An access aisle that must stay clear', 'Parking for motorcycles and scooters', 'Short stops only', 'Shopping carts'], 'People need the space to get in and out with a wheelchair or a ramp.'],
   ],
 };

@@ -13,11 +13,12 @@ export default {
       'At 50 mph, you need about 400 feet, about one city block.',
       'At 60 mph, stopping can take about three times as far as at 30 mph.',
       'Look 15 seconds ahead. Steering around a hazard is often faster than stopping.' ] },
-    { title: 'Wet, snowy and icy roads', src: ['guide2023'], art: ['slippery'], points: [
+    { title: 'Wet, snowy and icy roads', src: ['guide', 'guide2023'], art: ['slippery'], points: [
+      'On a hot day, the first few minutes of rain are very slippery, because oil rises from the road.',
       'Wet road: slow down by about 10 mph. Packed snow: cut your speed in half. Ice: slow to a crawl.',
       'Hydroplaning is when tires ride on water and lose the road. In heavy rain, it can happen at about 50 mph, and sooner with worn tires.',
-      'If you hydroplane, ease off the gas and steer straight.',
-      'Bridges, overpasses and shaded spots freeze first.',
+      'If you hydroplane, take your foot off the gas, press the brakes gently, keep the wheel steady and look where you want to go.',
+      'Bridges, overpasses and shaded spots freeze first. Black ice is a thin layer that is hard to see.',
       'Studded tires are legal from November 1 to March 31.' ] },
     { title: 'Darkness and fog', src: ['guide', 'guide2023'], points: [
       'Headlights must be on from 30 minutes after sunset to 30 minutes before sunrise, and in rain, snow, fog or smoke.',
@@ -26,7 +27,7 @@ export default {
       'Use low beams in fog, snow and heavy rain. High beams reflect back at you.',
       'If oncoming lights blind you, look toward the right edge of the road.' ] },
     { title: 'Curves and hills', src: ['guide', 'guide2023'], art: ['advisory', 'hill'], points: [
-      'Slow down before the curve, not in it.',
+      'Slow down before the curve. In it, hold a steady speed and steer gently. Speed up gradually as you leave.',
       'Follow the yellow advisory speed, and go slower in bad weather.',
       'On a long downhill, stay in the right lane, use a lower gear and watch your speed.' ] },
   ],
@@ -39,7 +40,7 @@ export default {
     ['sp06', 'About how far do you travel before you stop from 50 mph on a dry road, including reaction time?', ['400 feet', '100 feet', '200 feet', '1,000 feet'], 'That is about one city block. From 30 mph, it is about 200 feet.'],
     ['sp07', 'How much should you slow down on packed snow?', ['By about half', 'By 5 mph', 'Not at all with new tires', 'By about 10 mph'], 'Cut your speed in half on packed snow. On a wet road, slow by about 10 mph.'],
     ['sp08', 'What is hydroplaning?', ['Tires riding on water and losing contact with the road', 'Brakes overheating and fading on a long, steep hill', 'An engine stalling in deep water', 'Wipers failing in heavy rain'], 'Slow down in heavy rain and keep good tread to prevent it.', 'slippery'],
-    ['sp09', 'Your car starts to hydroplane. What do you do?', ['Ease off the gas and steer straight', 'Brake hard', 'Turn sharply to find grip', 'Accelerate through the water'], 'Slowing gently lets the tires touch the road again. Hard braking or steering can start a skid.'],
+    ['sp09', 'Your car starts to hydroplane. What do you do first?', ['Take your foot off the gas and keep the wheel steady', 'Brake as hard as you can', 'Turn the wheel sharply until you feel some grip', 'Accelerate through the water'], 'Then press the brakes gently and look where you want to go until the tires grip again.'],
     ['sp10', 'Which part of the road usually freezes first?', ['Bridges and overpasses', 'City streets', 'Roads in the sun', 'Uphill lanes'], 'Bridges have cold air above and below, so they ice over before the rest of the road.'],
     ['sp11', 'When must your headlights be on?', ['From 30 minutes after sunset to 30 minutes before sunrise', 'From one hour after sunset to one hour before sunrise', 'Only when streetlights are on', 'Only on highways at night'], 'Turn them on in rain, snow, fog and smoke too.'],
     ['sp12', 'A car is coming toward you at night. When do you switch to low beams?', ['Within 500 feet', 'Within 100 feet', 'Within 50 feet', 'Only if they flash at you'], 'Dim them within 500 feet of oncoming vehicles, and within 300 feet of a vehicle ahead.'],
@@ -49,5 +50,9 @@ export default {
     ['sp16', 'When should you slow down for a curve?', ['Before you enter it', 'Halfway through', 'As you leave it', 'Only if you start to slide'], 'Braking in a curve can make you skid.', 'curve'],
     ['sp17', 'When are studded tires legal in Washington?', ['November 1 to March 31', 'All year', 'October 1 to May 1', 'December 1 to February 28'], 'Stud-free winter tires are legal all year.'],
     ['sp18', 'At night, how fast should you drive?', ['Slow enough to stop within the distance your headlights show', 'At the posted limit', 'At the speed of the car ahead', '10 mph above daytime speed, to get home sooner'], 'Headlights show about 400 feet. If you need more than that to stop, you are going too fast.'],
+    ['sp19', 'When is a road most slippery on a hot day?', ['In the first few minutes of rain', 'After an hour of steady rain', 'Just before it rains', 'As the road dries'], 'Heat brings oil to the surface. The road stays slippery until the rain washes it away.', 'slippery'],
+    ['sp20', 'What should you do while you are in a curve?', ['Hold a steady speed and steer gently', 'Brake firmly', 'Accelerate hard to get through it', 'Shift to neutral'], 'Sudden braking or acceleration upsets the balance of the car.', 'curve'],
+    ['sp21', 'What is black ice?', ['A thin layer of ice that is hard to see', 'Snow mixed with road oil', 'Dirty ice stuck to a truck’s tires', 'Thick ice on a lake road'], 'Expect it whenever the temperature is near or below freezing.'],
+    ['sp22', 'What does driving faster do to your vision?', ['It makes all of it worse', 'It sharpens your side vision', 'It makes no difference', 'It helps you see farther'], 'Higher speeds reduce the quality of your central, fringe and side vision.'],
   ],
 };

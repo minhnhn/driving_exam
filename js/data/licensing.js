@@ -1,6 +1,6 @@
 export default {
-  id: 'licensing', title: 'Getting and keeping a license', weight: 1,
-  blurb: 'Permits, tests, restrictions and deadlines',
+  id: 'licensing', title: 'Licenses, tickets and police stops', weight: 1,
+  blurb: 'Permits, tests, deadlines and what to do when pulled over',
   lessons: [
     { title: 'The two tests', src: ['dol', 'guide'], points: [
       'Knowledge test: 40 multiple-choice questions. You need 32 correct to pass.',
@@ -9,7 +9,7 @@ export default {
     { title: 'Instruction permit', src: ['guide'], points: [
       'With a driver training course, you can apply at 15. Without one, at 15½ after the knowledge test.',
       'A permit is good for 1 year.',
-      'Practice with a licensed driver beside you who has at least 5 years of experience.' ] },
+      'Aged 18 or over? Practice with a licensed driver who has at least 5 years of experience.' ] },
     { title: 'New rules for first licenses', src: ['course'], points: [
       'Since November 1, 2026, first-time applicants under 25 must take a free online course on work zones and first responders. It takes about an hour.',
       'From January 1, 2027, applicants aged 18 also need driver education. The age rises each year until it covers everyone under 22 in 2030.' ] },
@@ -23,6 +23,12 @@ export default {
       'Report a new address within 10 days.',
       'Bought a vehicle? Transfer the title within 15 days. Sold one? Report the sale within 5 days.',
       'If your license has been expired for 8 years or more, you retake both tests.' ] },
+    { title: 'If the police stop you', src: ['guide'], points: [
+      'Signal and pull to the right side of the road as soon as it is safe.',
+      'Turn off the engine and radio. At night, turn on the inside light.',
+      'Stay in the car with your hands on the steering wheel.',
+      'Say right away if you have a weapon. Say where your documents are before you reach for them.',
+      'You sign a ticket to accept it, not to admit guilt. Respond to it within 15 days.' ] },
   ],
   questions: [
     ['li01', 'You move to Washington with a license from another state. How long do you have to get a Washington license?', ['30 days', '6 months', '1 year', '10 days'], 'New residents have 30 days.'],
@@ -37,5 +43,8 @@ export default {
     ['li10', 'What is needed to ride a motorcycle legally?', ['An endorsement on your license', 'Only a regular driver license', 'A commercial license', 'A second car license'], 'Motorcycles need an extra endorsement.'],
     ['li11', 'How long must a 16- or 17-year-old hold a permit before getting a license?', ['At least 6 months', 'At least 1 month', 'At least 1 year', 'At least 2 weeks'], 'They must also finish a driver training course.'],
     ['li12', 'How long is an instruction permit good for?', ['1 year', '3 months', '2 years', '5 years'], 'You can renew it for a fee.'],
+    ['li13', 'An officer pulls you over. What do you do after you stop?', ['Stay in the car with your hands on the wheel', 'Get out and walk to the officer', 'Look for your documents in the glove box', 'Call a friend'], 'Wait for instructions, and say where your documents are before you reach for them.'],
+    ['li14', 'What does your signature on a traffic ticket mean?', ['You accept the ticket, but don’t admit guilt', 'You admit that you broke the law', 'You agree to pay today', 'You give up your right to go to court'], 'Refusing to sign can lead to arrest. You can contest the ticket later.'],
+    ['li15', 'How long do you have to respond to a traffic ticket?', ['15 days', '5 days', '60 days', '1 year'], 'If you ignore it, your license can be suspended.'],
   ],
 };

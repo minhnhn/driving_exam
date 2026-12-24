@@ -1,6 +1,6 @@
 # Washington driving test prep
 
-A web app for studying for the Washington State driver knowledge test. It has short lessons on 13 topics, 209 practice questions with explanations, and a 40-question mock exam with the real pass mark of 32.
+A web app for studying for the Washington State driver knowledge test. It has short lessons on 13 topics, 232 practice questions with explanations, and a 40-question mock exam with the real pass mark of 32.
 
 It is an independent study tool, not made by the Department of Licensing. The questions are written from the driver guide. They are not the real test questions.
 
@@ -30,6 +30,6 @@ Keep a question's id when you edit it, because saved progress refers to it. Pict
 
 ## Sources
 
-Each lesson names its source. Most come from the current [Washington State Driver Guide](https://dol.wa.gov/driver-licenses-and-permits/driver-training-and-testing/driver-guides). Following distance, freeways, weather, hill parking and emergencies come from the April 2023 edition, because those pages of the current edition could not be read when the app was written. They should be checked against the current guide.
+Each lesson names its source. The lessons were checked against the 2025 [Washington Driver Guide](https://dol.wa.gov/media/pdf/4745/driver-guidepdf/download?inline). A few details that the 2025 guide leaves out, such as the four-second rule, stopping distances and brake failure, come from the April 2023 edition. State law is cited where it adds something.
 
 The font is [Overpass](https://overpassfont.org), under the SIL Open Font License (`fonts/OFL.txt`).
