@@ -1,0 +1,52 @@
+export default {
+  id: 'parking', title: 'Parking and special zones', weight: 2,
+  blurb: 'Distances, hills, school zones and work zones',
+  lessons: [
+    { title: 'Distances to remember', src: ['guide'], points: [
+      '5 feet from a driveway, alley or private road.',
+      '15 feet from a fire hydrant.',
+      '20 feet from a pedestrian safety zone.',
+      '30 feet from a traffic signal, stop sign or yield sign.',
+      '50 feet from a railroad crossing.',
+      '75 feet from a fire station driveway on the opposite side of the street.',
+      'No more than 12 inches from the curb.' ] },
+    { title: 'Never park here', src: ['guide'], points: [
+      'In an intersection, or on a crosswalk, sidewalk or bike lane.',
+      'On a bridge or overpass, or in a tunnel or underpass.',
+      'Facing oncoming traffic, or beside another parked car (double parking).',
+      'On a freeway shoulder, unless it is an emergency.',
+      'White curb: short stops only. Yellow or red curb: loading zone or other restriction.' ] },
+    { title: 'Parking on a hill', src: ['guide2023'], art: ['uphill', 'downhill', 'nocurb'], points: [
+      'Always set the parking brake.',
+      'Uphill with a curb: turn your wheels away from the curb.',
+      'Downhill with a curb: turn your wheels toward the curb.',
+      'No curb, uphill or downhill: turn your wheels toward the edge of the road.',
+      'The idea is the same each time. If the car rolls, the curb stops it, or it rolls away from traffic.' ] },
+    { title: 'School and work zones', src: ['guide'], art: ['school', 'workers'], points: [
+      'School zone: 20 mph.',
+      'Work zone: slow down even if you see no workers, and obey flaggers.',
+      'Fines double in a work zone when workers are present.' ] },
+    { title: 'Emergency zones', src: ['guide', 'zone'], points: [
+      'This applies to stopped emergency, tow, roadside help and work vehicles with warning lights.',
+      'Move over a lane if it is safe.',
+      'If you can’t, slow to at least 10 mph below the posted limit, and never go faster than 50 mph.',
+      'The zone covers 200 feet before and after the vehicle. Fines are doubled.' ] },
+  ],
+  questions: [
+    ['pk01', 'How far from a fire hydrant must you park?', ['15 feet', '5 feet', '30 feet', '50 feet'], 'Firefighters need space to connect hoses.'],
+    ['pk02', 'How far from a stop sign must you park?', ['30 feet', '10 feet', '15 feet', '75 feet'], 'Closer than that, your car hides the sign and people crossing. The same distance applies to signals and yield signs.'],
+    ['pk03', 'How far from a railroad crossing must you park?', ['50 feet', '15 feet', '30 feet', '100 feet'], 'Leave space so that drivers can see an approaching train.', 'crossbuck'],
+    ['pk04', 'When you park beside a curb, how close must you be?', ['Within 12 inches', 'Within 18 inches', 'Within 2 feet', 'Touching it'], 'Your wheels must be no more than 12 inches from the curb.'],
+    ['pk05', 'You park facing uphill beside a curb. Which way do you turn your wheels?', ['Away from the curb', 'Toward the curb', 'Straight ahead', 'It makes no difference'], 'If the car rolls back, the front tire catches the curb and stops it.', 'uphillq'],
+    ['pk06', 'You park facing downhill beside a curb. Which way do you turn your wheels?', ['Toward the curb', 'Away from the curb', 'Straight ahead', 'Toward the center line'], 'If the car rolls forward, the tire hits the curb and stops it.', 'downhillq'],
+    ['pk07', 'You park on a hill with no curb. Which way do you turn your wheels?', ['Toward the edge of the road', 'Toward the center of the road', 'Straight ahead', 'Left if uphill, right if downhill'], 'If the car rolls, it rolls away from traffic. This is true uphill and downhill.', 'nocurbq'],
+    ['pk08', 'How close to a driveway may you park?', ['No closer than 5 feet', 'No closer than 1 foot', 'No closer than 20 feet', 'No closer than 30 feet'], 'The same 5 feet applies to alleys and private roads.'],
+    ['pk09', 'What does a white curb mean?', ['Short stops only', 'No stopping at any time', 'Free parking all day', 'Parking for people with disabilities'], 'White is for quick stops, such as dropping off a passenger.'],
+    ['pk10', 'What happens to traffic fines in a work zone when workers are present?', ['They double', 'They stay the same', 'They are cut in half', 'They become warnings'], 'Work zone fines are doubled.', 'workers'],
+    ['pk11', 'A police car is stopped on the shoulder with its lights flashing. What do you do?', ['Move over a lane if it is safe, or slow down', 'Hold your speed and lane, and avoid looking', 'Stop in your lane', 'Pass at the speed limit'], 'Move over if you can. If not, slow to at least 10 mph below the limit.'],
+    ['pk12', 'The limit is 60 mph, and you can’t move over for a tow truck working on the shoulder. What is the fastest you may go?', ['50 mph', '60 mph', '55 mph', '40 mph'], 'Slow to at least 10 mph below the posted limit, and never faster than 50 mph.'],
+    ['pk13', 'There are no workers in sight in a work zone. What do you do?', ['Slow down and follow the signs', 'Drive at your normal speed', 'Move the cones aside', 'Use the closed lane'], 'Narrow lanes, bumps and equipment are still hazards.', 'workers'],
+    ['pk14', 'When may you stop on a freeway shoulder?', ['Only in an emergency', 'To check a map', 'To make a phone call', 'To wait for a friend'], 'Take the next exit for anything that is not an emergency.'],
+    ['pk15', 'What should you always do when you park on a hill?', ['Set the parking brake', 'Leave the car in neutral', 'Leave the hazard lights on', 'Turn on the headlights'], 'Set the brake first, then turn the wheels the right way.'],
+  ],
+};

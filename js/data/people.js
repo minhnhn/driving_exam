@@ -1,0 +1,42 @@
+export default {
+  id: 'people', title: 'Pedestrians, bikes and motorcycles', weight: 3,
+  blurb: 'Sharing the road with people who have no metal around them',
+  lessons: [
+    { title: 'People walking', src: ['guide', 'crosswalk'], art: ['pedestrian'], points: [
+      'Every intersection is a legal crosswalk, marked or not.',
+      'Stop for people crossing. Wait until they have cleared your lane and one more lane.',
+      'For someone with a wheelchair, cane, guide dog or service animal, wait until they have crossed completely.',
+      'Don’t honk near a service animal or a person walking.',
+      'Never pass a vehicle that is stopped at a crosswalk. It may be stopped for someone you can’t see.' ] },
+    { title: 'People on bicycles', src: ['guide'], art: ['bikebox'], points: [
+      'Bicyclists have the same rights and duties as drivers, and may use the full lane.',
+      'Bicyclists in a crosswalk are treated as pedestrians.',
+      'Leave at least 3 feet when you follow or pass.',
+      'With two lanes in your direction, move over one full lane to pass. With one lane each way, use the other lane only when nobody is coming.',
+      'Don’t pass a bicyclist just before you turn right. Let them clear the intersection.',
+      'Enter a bike lane only to turn, or to cross it to park. Look for bicycles before you open your door.' ] },
+    { title: 'Motorcycles', src: ['guide'], points: [
+      'Motorcyclists have the right to a full lane. Never share a lane with one.',
+      'They are hard to see. Look twice, especially before you turn left.',
+      'They may swerve around gravel, potholes or manhole covers. Expect it.',
+      'They may slow down without a brake light, by easing off the throttle.',
+      'Some motorcycle turn signals don’t cancel by themselves. Make sure the rider is really turning.' ] },
+  ],
+  questions: [
+    ['pe01', 'A person steps into an unmarked crosswalk at an intersection. What do you do?', ['Stop and let them cross', 'Continue, because there are no markings', 'Honk so that they step back', 'Drive around them'], 'Every intersection is a legal crosswalk, painted or not.'],
+    ['pe02', 'A pedestrian is crossing in front of you. When may you go?', ['When they have cleared your lane and one more lane', 'As soon as they leave your lane', 'When they are halfway across and still walking', 'When they make eye contact'], 'Wait for your lane plus one additional lane.'],
+    ['pe03', 'A person with a guide dog is crossing. When may you go?', ['When they have crossed completely', 'When they have cleared your lane', 'After a short honk', 'After five seconds'], 'Wait until people using a wheelchair, cane, guide dog or service animal are all the way across.'],
+    ['pe04', 'What is the least space to leave when you pass a bicyclist?', ['3 feet', '1 foot', '18 inches', '10 feet'], 'Leave at least 3 feet from the widest part of your vehicle, and more when you can.'],
+    ['pe05', 'You are on a road with two lanes in your direction. A bicyclist is in the right lane. How do you pass?', ['Move completely into the left lane', 'Squeeze by in the same lane', 'Honk until they move over', 'Pass on their right'], 'You may not share a lane with a bicyclist. Move over one full lane.'],
+    ['pe06', 'You want to turn right, and a bicyclist is just ahead of you on the right. What do you do?', ['Let them clear the intersection, then turn behind them', 'Pass them quickly, then turn right in front of them', 'Turn beside them', 'Honk so that they stop'], 'Turning across a bicyclist’s path is a common cause of crashes.'],
+    ['pe07', 'May a bicyclist ride in the middle of a travel lane?', ['Yes, they may use the full lane', 'No, they must stay on the shoulder', 'Only on streets under 20 mph', 'Only when passing'], 'Bicyclists have the same rights and duties as drivers.'],
+    ['pe08', 'When may you drive in a bike lane?', ['To turn, or to cross it to park', 'To pass slow traffic', 'To wait for a passenger', 'Any time it is empty'], 'Otherwise stay out, and check for bicyclists before you cross it.'],
+    ['pe09', 'How much of a lane may a motorcyclist use?', ['The full lane', 'The right third', 'The left half', 'Whatever cars leave free'], 'Never move into the same lane beside a motorcycle.'],
+    ['pe10', 'Why might a motorcycle slow down with no brake light?', ['The rider eased off the throttle', 'Motorcycles have no brake lights', 'The rider is about to park', 'The light works only at night'], 'Leave extra space, and watch the rider as well as the light.'],
+    ['pe11', 'A motorcycle’s turn signal has been blinking for several blocks. What should you assume?', ['It may not have cancelled, so wait until you see it turn', 'It will turn at the next street, so you can go now', 'The rider wants you to pass', 'The motorcycle has broken down'], 'Some motorcycle signals must be cancelled by hand.'],
+    ['pe12', 'You have just parked beside a bike lane. What do you do before opening your door?', ['Check mirrors and look back for bicyclists', 'Open it quickly, so it is out for less time', 'Honk once', 'Turn on your headlights'], 'Opening a door into a bicyclist’s path can cause serious injury. Use the hand farthest from the door, which turns your body to look.'],
+    ['pe13', 'A car in the next lane is stopped at a crosswalk. What do you do?', ['Stop, because someone may be crossing', 'Pass it slowly with your lights on', 'Change lanes to get around', 'Honk to warn the driver'], 'The stopped car may hide the person crossing.'],
+    ['pe14', 'Bicyclists in a crosswalk are treated as what?', ['Pedestrians', 'Motor vehicles', 'Slow-moving vehicles', 'Emergency vehicles'], 'Give them the same right-of-way as people walking.'],
+    ['pe15', 'Why might a motorcyclist suddenly change position in the lane?', ['To avoid gravel, a pothole or a seam in the road', 'To invite you to share the lane', 'To signal that they are about to stop', 'Because the law requires it'], 'Hazards that a car rolls over can knock down a motorcycle. Give riders room.'],
+  ],
+};

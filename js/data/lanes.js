@@ -1,0 +1,51 @@
+export default {
+  id: 'lanes', title: 'Lanes, passing and following', weight: 4,
+  blurb: 'Space around you, lane changes and freeways',
+  lessons: [
+    { title: 'Following distance', src: ['guide2023'], points: [
+      'Use the four-second rule above 30 mph. At 30 mph or less, two to three seconds is enough in good conditions.',
+      'Pick a sign or pole. When the car ahead passes it, count “one-one-thousand, two-one-thousand…” until you reach it.',
+      'If you get there before you finish counting, drop back.',
+      'Add space on slippery roads, behind motorcycles, behind large vehicles, and in poor visibility.',
+      'Stay at least 500 feet behind a fire truck that is responding.' ] },
+    { title: 'When someone tailgates you', src: ['guide2023'], points: [
+      'Move to the right lane if there is one.',
+      'If not, slow down gradually so that they can pass.',
+      'Never brake suddenly to warn them.' ] },
+    { title: 'Changing lanes', src: ['guide'], points: [
+      'Check your mirrors, signal at least 100 feet ahead, then look over your shoulder into the blind zone.',
+      'Keep the wheel straight while you look.',
+      'Check the far lane too. Someone may be moving into the same space.',
+      'Cancel the signal when you finish.' ] },
+    { title: 'Passing', src: ['guide', 'guide2023'], points: [
+      'Keep right except to pass. Carpool lanes are not passing lanes.',
+      'The speed limit still applies while you pass.',
+      'Never pass on the shoulder, paved or not.',
+      'At 55 mph, passing takes about 10 seconds. You need about 1,600 feet, or one third of a mile, of clear road ahead.',
+      'Don’t start to pass within one third of a mile of a hill or curve.' ] },
+    { title: 'Freeways', src: ['guide', 'guide2023'], points: [
+      'Use the on-ramp to reach the speed of traffic. Look for a gap of about four seconds.',
+      'Don’t stop at the end of the ramp unless you must.',
+      'When you leave, slow down on the exit ramp, not on the freeway.',
+      'Missed your exit? Go to the next one. Backing up on a freeway or its shoulder is illegal.',
+      'On a two-lane road, if five or more vehicles are lined up behind you, pull over where it is safe and let them pass.' ] },
+  ],
+  questions: [
+    ['ln01', 'You are driving 50 mph on a dry road. How much space should you leave behind the car ahead?', ['At least four seconds', 'One second', 'Two car lengths', 'Half a second'], 'Use four seconds above 30 mph, and more in bad conditions.'],
+    ['ln02', 'How do you measure following distance?', ['Count the seconds until you reach an object the car ahead passed', 'Count the lane lines you can see between your car and theirs', 'Compare your speedometers', 'Check whether you can read their license plate'], 'Counting in seconds works at any speed, because the distance grows as you go faster.'],
+    ['ln03', 'A driver is following you too closely. There is no lane to your right. What do you do?', ['Slow down gradually so that they can pass', 'Brake hard to warn them', 'Speed up until there is more space behind you', 'Turn on your high beams'], 'Slowing gradually gives them a chance to pass. Sudden braking could cause a crash.'],
+    ['ln04', 'What must you do just before you change lanes?', ['Look over your shoulder into your blind zone', 'Tap the brakes twice', 'Turn on your hazard lights to warn other drivers', 'Look only in the rearview mirror'], 'Mirrors don’t show everything. Turn your head and check.'],
+    ['ln05', 'Where should you normally drive on a road with two lanes in your direction?', ['In the right lane, except to pass', 'In the left lane', 'In whichever lane is faster', 'Between the two lanes'], 'Washington drivers keep right except to pass.'],
+    ['ln06', 'You are passing a slower car. May you go over the speed limit?', ['No, the limit still applies', 'Yes, by up to 10 mph', 'Yes, on two-lane roads', 'Yes, if you return quickly'], 'Speed limits apply even when you pass.'],
+    ['ln07', 'When may you pass on the shoulder?', ['Never', 'When traffic is stopped', 'When it is paved', 'When the car ahead is turning left'], 'Passing on the shoulder is illegal, whether or not it is paved.'],
+    ['ln08', 'You miss your freeway exit. What do you do?', ['Continue to the next exit', 'Back up on the shoulder', 'Make a U-turn across the median', 'Stop and wait for a gap'], 'Backing up on a freeway or its shoulder is illegal and very dangerous.'],
+    ['ln09', 'Where should you slow down when you leave a freeway?', ['On the exit ramp', 'In the right lane, well before the exit', 'On the shoulder', 'At the exit sign'], 'Slowing in the travel lane surprises drivers behind you.'],
+    ['ln10', 'What is the main purpose of an on-ramp?', ['To let you reach the speed of traffic before merging', 'To give you a place to stop', 'To let you pass slower cars before the freeway', 'To check your mirrors while parked'], 'Match the speed of traffic, find a gap and merge without stopping.'],
+    ['ln11', 'How big a gap should you look for when you merge?', ['About four seconds', 'One car length', 'About one second', 'Any gap you fit in'], 'A four-second gap leaves space both ahead of you and behind you.'],
+    ['ln12', 'On a two-lane road, you drive slowly and five cars are lined up behind you. What do you do?', ['Pull over where it is safe and let them pass', 'Hold your speed and lane', 'Wave them past on a curve', 'Speed up above the limit until they drop back'], 'With five or more vehicles behind you, pull off where it is safe.'],
+    ['ln13', 'You want to pass on a two-lane road at 55 mph. About how much clear road do you need?', ['One third of a mile', 'One city block', '300 feet', 'Two miles'], 'Passing takes about 10 seconds, and an oncoming car covers just as much road. That makes about 1,600 feet.'],
+    ['ln14', 'In which situation should you leave extra following distance?', ['Behind a motorcycle', 'Behind a car going your speed on a dry day', 'On a straight, empty road', 'When you are late'], 'Motorcycles can stop quickly, and a rider who falls has no protection.'],
+    ['ln15', 'May you use the carpool lane to pass slower traffic when you are alone?', ['No', 'Yes, for less than a mile', 'Yes, if you signal', 'Yes, on weekends'], 'HOV lanes are not passing lanes. You need the posted number of people.', 'hov'],
+    ['ln16', 'How close may you follow a fire truck responding to an emergency?', ['No closer than 500 feet', 'No closer than 100 feet', 'Three car lengths', 'As close as you like behind it'], 'Stay at least 500 feet back.'],
+  ],
+};

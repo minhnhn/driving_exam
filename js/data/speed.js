@@ -1,0 +1,53 @@
+export default {
+  id: 'speed', title: 'Speed, weather and night', weight: 4,
+  blurb: 'Speed limits, stopping distance, rain, ice and dark',
+  lessons: [
+    { title: 'Limits when no sign is posted', src: ['speed', 'guide2023'], art: ['speed25'], points: [
+      'School zones: 20 mph.',
+      'City and town streets: 25 mph.',
+      'County roads: 50 mph.',
+      'State highways: 60 mph.',
+      'A limit is the maximum for ideal conditions. You can be ticketed for unsafe speed below it.' ] },
+    { title: 'Stopping takes longer than you think', src: ['guide2023'], points: [
+      'At 30 mph on a dry road, you need about 200 feet to see a danger, react and stop.',
+      'At 50 mph, you need about 400 feet, about one city block.',
+      'At 60 mph, stopping can take about three times as far as at 30 mph.',
+      'Look 15 seconds ahead. Steering around a hazard is often faster than stopping.' ] },
+    { title: 'Wet, snowy and icy roads', src: ['guide2023'], art: ['slippery'], points: [
+      'Wet road: slow down by about 10 mph. Packed snow: cut your speed in half. Ice: slow to a crawl.',
+      'Hydroplaning is when tires ride on water and lose the road. In heavy rain, it can happen at about 50 mph, and sooner with worn tires.',
+      'If you hydroplane, ease off the gas and steer straight.',
+      'Bridges, overpasses and shaded spots freeze first.',
+      'Studded tires are legal from November 1 to March 31.' ] },
+    { title: 'Darkness and fog', src: ['guide', 'guide2023'], points: [
+      'Headlights must be on from 30 minutes after sunset to 30 minutes before sunrise, and in rain, snow, fog or smoke.',
+      'Headlights show about 400 feet ahead. Don’t drive faster than you can stop within that distance.',
+      'Switch to low beams within 500 feet of an oncoming vehicle, and within 300 feet behind another vehicle.',
+      'Use low beams in fog, snow and heavy rain. High beams reflect back at you.',
+      'If oncoming lights blind you, look toward the right edge of the road.' ] },
+    { title: 'Curves and hills', src: ['guide', 'guide2023'], art: ['advisory', 'hill'], points: [
+      'Slow down before the curve, not in it.',
+      'Follow the yellow advisory speed, and go slower in bad weather.',
+      'On a long downhill, stay in the right lane, use a lower gear and watch your speed.' ] },
+  ],
+  questions: [
+    ['sp01', 'What is the speed limit on a city street when no sign is posted?', ['25 mph', '20 mph', '35 mph', '40 mph'], 'State law sets 25 mph for city and town streets unless a sign says otherwise. Many Seattle streets are posted lower.'],
+    ['sp02', 'What is the speed limit on a county road when no sign is posted?', ['50 mph', '35 mph', '60 mph', '45 mph'], 'State law sets 50 mph for county roads unless posted.'],
+    ['sp03', 'What is the speed limit on a state highway when no sign is posted?', ['60 mph', '50 mph', '70 mph', '55 mph'], 'State law sets 60 mph for state highways. Some freeways are posted higher.'],
+    ['sp04', 'What is the speed limit in a school zone?', ['20 mph', '25 mph', '15 mph', '30 mph'], 'Watch for children before and after school hours too.', 'school'],
+    ['sp05', 'It is raining hard, and the limit is 60 mph. You drive 58 and slide. Can you get a ticket?', ['Yes, because you were going too fast for conditions', 'No, because you were driving under the limit', 'Only if you hit something', 'Only if an officer saw you brake'], 'The posted limit is for ideal conditions. You must drive at a safe speed for the weather and traffic.'],
+    ['sp06', 'About how far do you travel before you stop from 50 mph on a dry road, including reaction time?', ['400 feet', '100 feet', '200 feet', '1,000 feet'], 'That is about one city block. From 30 mph, it is about 200 feet.'],
+    ['sp07', 'How much should you slow down on packed snow?', ['By about half', 'By 5 mph', 'Not at all with new tires', 'By about 10 mph'], 'Cut your speed in half on packed snow. On a wet road, slow by about 10 mph.'],
+    ['sp08', 'What is hydroplaning?', ['Tires riding on water and losing contact with the road', 'Brakes overheating and fading on a long, steep hill', 'An engine stalling in deep water', 'Wipers failing in heavy rain'], 'Slow down in heavy rain and keep good tread to prevent it.', 'slippery'],
+    ['sp09', 'Your car starts to hydroplane. What do you do?', ['Ease off the gas and steer straight', 'Brake hard', 'Turn sharply to find grip', 'Accelerate through the water'], 'Slowing gently lets the tires touch the road again. Hard braking or steering can start a skid.'],
+    ['sp10', 'Which part of the road usually freezes first?', ['Bridges and overpasses', 'City streets', 'Roads in the sun', 'Uphill lanes'], 'Bridges have cold air above and below, so they ice over before the rest of the road.'],
+    ['sp11', 'When must your headlights be on?', ['From 30 minutes after sunset to 30 minutes before sunrise', 'From one hour after sunset to one hour before sunrise', 'Only when streetlights are on', 'Only on highways at night'], 'Turn them on in rain, snow, fog and smoke too.'],
+    ['sp12', 'A car is coming toward you at night. When do you switch to low beams?', ['Within 500 feet', 'Within 100 feet', 'Within 50 feet', 'Only if they flash at you'], 'Dim them within 500 feet of oncoming vehicles, and within 300 feet of a vehicle ahead.'],
+    ['sp13', 'You are following a car at night. Within what distance must you use low beams?', ['300 feet', '100 feet', '500 feet', '1,000 feet'], 'High beams in a mirror can blind the driver ahead.'],
+    ['sp14', 'Which lights should you use in fog?', ['Low beams', 'High beams', 'Parking lights only', 'No lights'], 'High beams reflect off fog, snow and rain, and make it harder to see.'],
+    ['sp15', 'An oncoming driver’s high beams blind you. Where should you look?', ['Toward the right edge of the road', 'Straight at the lights, until they pass', 'At your dashboard', 'Toward the center line'], 'The right edge line guides you until the vehicle passes.'],
+    ['sp16', 'When should you slow down for a curve?', ['Before you enter it', 'Halfway through', 'As you leave it', 'Only if you start to slide'], 'Braking in a curve can make you skid.', 'curve'],
+    ['sp17', 'When are studded tires legal in Washington?', ['November 1 to March 31', 'All year', 'October 1 to May 1', 'December 1 to February 28'], 'Stud-free winter tires are legal all year.'],
+    ['sp18', 'At night, how fast should you drive?', ['Slow enough to stop within the distance your headlights show', 'At the posted limit', 'At the speed of the car ahead', '10 mph above daytime speed, to get home sooner'], 'Headlights show about 400 feet. If you need more than that to stop, you are going too fast.'],
+  ],
+};
